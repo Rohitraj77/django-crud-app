@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style>
+		body{
+			background-image: linear-gradient(to right,#E2A16F,#FFF0DD);
+
+		}
+		h1{
+			color: darkred;
+		}
+		form{
+			color: darkred;
+		}
+		input{
+			color: darkred	;
+		}
+		button{
+			color: ghostwhite;
+			background-image: linear-gradient(darkred);
+			height: 35px;
+			width: 80px;
+			font-size: 15px;
+		}
+	</style>
+</head>
+<body>
+	<center>
+		<h1>Updation Form</h1>
+		<form method="post">
+			Name:<input type="text" name="name" value={{stud.name}}>
+			<br><br>
+			Age:<input type="number" name="age" value={{stud.age}}>
+			<br><br>
+			Dob:<input type="date" name="dob" value={{stud.dob}}>
+			<br><br>
+			Marks:<input type="number" name="marks" value={{stud.marks}}>
+			<br><br>
+			Place:<input type="text" name="place" value={{stud.place}}>
+			<br><br>
+			Email:<input type="email" name="email" value={{stud.email}}>
+			<br><br>
+			{% csrf_token %}
+			<button>submit</button>
+		</form>
+	</center>
+</body>
+</html>
